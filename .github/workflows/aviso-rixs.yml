@@ -1,0 +1,94 @@
+# AVISO RIXS: GitHub revisa cada 10 minutos si el enlace vigente (enlace.json) abre.
+# Cuando algo CAMBIA, la ejecucion termina en rojo a proposito: GitHub te manda un correo
+# ("Run failed: AVISO RIXS") con el motivo. Mientras todo sigue igual, termina en verde y no avisa.
+#   - RIXS CAIDO      el enlace dejo de abrir (PC apagada, tunel cerrado o app.py caido)
+#   - ENLACE NUEVO    el vigilante publico un enlace distinto
+#   - RIXS VOLVIO     el mismo enlace volvio a abrir
+# El ultimo estado se guarda en la rama "monitor" (no toca la pagina de GitHub Pages).
+name: AVISO RIXS
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  push:
+    branches: [main]
+    paths: [enlace.json]
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'Mandar un aviso de prueba'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aviso-rixs
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Revisar el enlace de RIXS
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          PRUEBA: ${{ inputs.prueba }}
+        run: |
+          set -u
+          if [ "${PRUEBA:-false}" = "true" ]; then
+            echo "::error title=AVISO DE PRUEBA::Si te llego este correo, los avisos de RIXS funcionan."
+            exit 1
+          fi
+
+          url=$(jq -r '.url // empty' enlace.json 2>/dev/null)
+          if [ -z "$url" ]; then echo "::warning::enlace.json no tiene url"; exit 0; fi
+
+          # 3 intentos: un tropiezo de red no cuenta como caida
+          code=000
+          for i in 1 2 3; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 "$url/robots.txt" || true)
+            case "$code" in 2*|3*|401|403|404) break ;; esac
+            sleep 15
+          done
+          case "$code" in 2*|3*|401|403|404) estado=arriba ;; *) estado=caido ;; esac
+          echo "Enlace: $url  HTTP: $code  Estado: $estado"
+
+          prev=""
+          if git fetch -q origin monitor 2>/dev/null; then prev=$(git show FETCH_HEAD:estado.txt 2>/dev/null || true); fi
+          prev_estado=${prev%% *}
+          prev_url=${prev#* }
+          nuevo="$estado $url"
+          echo "Antes: ${prev:-(nada)}"
+
+          if [ "$nuevo" != "$prev" ]; then
+            tmp=$(mktemp -d)
+            git -C "$tmp" init -q
+            echo "$nuevo" > "$tmp/estado.txt"
+            git -C "$tmp" add estado.txt
+            git -C "$tmp" -c user.name="aviso-rixs" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "estado: $nuevo"
+            git -C "$tmp" push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${REPO}.git" HEAD:monitor
+          fi
+
+          if [ -z "$prev" ]; then echo "Primera revision: solo se guarda el estado."; exit 0; fi
+
+          if [ "$estado" = "caido" ] && [ "$prev" != "$nuevo" ]; then
+            echo "::error title=RIXS CAIDO::$url no abre (HTTP $code). Revisa que la PC este prendida y el vigilante abierto."
+            exit 1
+          fi
+          if [ "$estado" = "arriba" ] && [ "$prev_url" != "$url" ]; then
+            echo "::error title=ENLACE NUEVO::RIXS cambio de enlace: $url"
+            exit 1
+          fi
+          if [ "$estado" = "arriba" ] && [ "$prev_estado" = "caido" ]; then
+            echo "::error title=RIXS VOLVIO::$url ya abre otra vez."
+            exit 1
+          fi
+          echo "Sin cambios."
