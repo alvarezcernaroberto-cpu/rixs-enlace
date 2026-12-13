@@ -1,50 +1,23 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>RIXS · Rediseño (entorno de pruebas)</title>
-<style>
-:root{--f:#0f141b;--s:#161c25;--s2:#1c2430;--b:#2a3340;--t:#e6eaf0;--t2:#a3adbb;--a:#2563eb;--av:#f59e0b}
-*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:15px/1.55 "Segoe UI",system-ui,sans-serif}
-main{max-width:960px;margin:0 auto;padding:40px 16px 64px}
-.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--av);color:#1a1205;font-weight:700;font-size:12px;letter-spacing:.04em}
-h1{font-size:30px;margin:12px 0 6px;letter-spacing:-.01em}h2{font-size:18px;margin:36px 0 12px}
-p{color:var(--t2);margin:0 0 12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px}
-a.card{display:flex;flex-direction:column;gap:6px;padding:18px;border:1px solid var(--b);border-radius:8px;background:var(--s);color:var(--t);text-decoration:none;min-height:44px}
-a.card:hover{border-color:#3a4556;background:var(--s2)}
-a.card b{font-size:16px}a.card span{color:var(--t2);font-size:14px}
-ul{margin:0;padding-left:20px;color:var(--t2)}li{margin:6px 0}li b{color:var(--t)}
-a{color:#60a5fa}
-</style>
-</head>
-<body>
-<main>
-<span class="tag">ENTORNO DE PRUEBAS</span>
-<h1>RIXS · Rediseño</h1>
-<p>Las pantallas rediseñadas, para verlas en el navegador antes de llevarlas al sistema real. Es una demo navegable con datos de ejemplo (no son datos reales de la planta): entra por el inicio de sesión con cualquier nómina y contraseña, cambia de pestaña, busca y abre «Más acciones». Nada se guarda.</p>
-
-<h2>Pantallas</h2>
-<div class="grid">
-  <a class="card" href="login.html"><b>Empieza aquí · Inicio de sesión</b><span>Error dentro de la pantalla, campos con etiqueta, sin video de fondo</span></a>
-  <a class="card" href="indicadores.html"><b>Mantenimiento · Indicadores</b><span>El atraso primero: 124 abiertas, 2 cerradas de 128</span></a>
-  <a class="card" href="ordenes.html"><b>Mantenimiento · Órdenes de trabajo</b><span>Un botón principal, "Más acciones" (pruébalo), estado "Vencida"</span></a>
-  <a class="card" href="ordenes-celular.html"><b>Órdenes en celular</b><span>Tarjetas y "Nueva orden" fija abajo</span></a>
-  <a class="card" href="sistema.html"><b>Sistema de diseño</b><span>Colores, tipografía y componentes ligados a los tokens --rx-*</span></a>
-</div>
-
-<h2>Mejoras sobre el RIXS real</h2>
-<p>La capa de mejoras (encabezado liso, avisos dentro de la página, textos en español, tablas en celular y accesibilidad) se prueba sobre el sistema en vivo desde <a href="../mejoras/">la página de vista previa</a>. Instrucciones para instalarla: <a href="../mejoras/LEEME.md">LEEME.md</a>.</p>
-
-<h2>Qué cambió después de la revisión</h2>
-<ul>
-  <li><b>Órdenes:</b> "Vencida · N días" en rojo cuando la fecha programada ya pasó; "Sin iniciar" en lugar de barra vacía; paginación de 44 px.</li>
-  <li><b>Botones:</b> todos de 44 px de alto, como pide el sistema.</li>
-  <li><b>Login:</b> sin cifras de relleno, texto de ejemplo con más contraste, enlaces más fáciles de tocar.</li>
-  <li><b>Estados:</b> "Abierta" en gris neutro; el ámbar queda solo para "Atención".</li>
-</ul>
-</main>
-</body>
-</html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RIXS · Rediseño</title>
+<style>:root{color-scheme:dark}body{margin:0;background:#0f141b;color:#e6eaf0;font:15px/1.5 Inter,system-ui,sans-serif}main{max-width:1080px;margin:0 auto;padding:40px 16px}h1{font-size:28px;margin:0 0 4px}p{color:#a3adbb;margin:0 0 28px}h2{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8792a2;margin:28px 0 10px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}a{display:block;padding:16px;border:1px solid #2a3340;border-radius:10px;background:#161c25;color:#e6eaf0;text-decoration:none}a:hover,a:focus-visible{border-color:#2563eb;outline:none}a b{display:block}a span{font-size:13px;color:#a3adbb}.av{padding:10px 14px;border-radius:8px;background:#2a1f05;border:1px solid #f59e0b55;color:#fcd34d;font-size:14px;margin-bottom:24px}</style></head><body><main>
+<h1>RIXS · rediseño de pantallas</h1><p>Maqueta navegable del entorno de pruebas. Todo usa datos de ejemplo; los botones no guardan nada.</p>
+<div class="av">El fondo animado actual del login se conserva. En la maqueta se ve una imitación estática.</div>
+<h2>Acceso</h2><div class="g">
+<a href="login.html"><b>Iniciar sesión</b><span>Fondo conservado, tarjeta nueva</span></a>
+<a href="solicitar-cuenta.html"><b>Solicitar cuenta</b><span>Formulario en 2 pasos</span></a>
+<a href="recuperar-contrasena.html"><b>Olvidé mi contraseña</b><span>3 métodos y requisitos visibles</span></a></div>
+<h2>Módulos</h2><div class="g">
+<a href="inicio.html"><b>Inicio</b><span>Resumen de planta</span></a>
+<a href="polivalencias.html"><b>Recursos Humanos</b><span>Polivalencias</span></a>
+<a href="picking.html"><b>Logística</b><span>Picking</span></a>
+<a href="calidad.html"><b>Calidad</b><span>Inspecciones y rechazos</span></a>
+<a href="produccion.html"><b>Producción</b><span>Hora por hora</span></a>
+<a href="indicadores.html"><b>Mantenimiento · Indicadores</b><span>KPIs de órdenes</span></a>
+<a href="ordenes.html"><b>Mantenimiento · Órdenes</b><span>Pestañas, búsqueda y menú funcionan</span></a>
+<a href="seguridad.html"><b>Seguridad</b><span>Días sin incidente</span></a>
+<a href="administracion.html"><b>Administración</b><span>Estado del sistema y accesos</span></a></div>
+<h2>Extras</h2><div class="g">
+<a href="ordenes-celular.html"><b>Órdenes en celular</b><span>Vista móvil</span></a>
+<a href="sistema.html"><b>Sistema de diseño</b><span>Colores, tipografía, componentes</span></a>
+<a href="../mejoras/"><b>Mejoras sobre RIXS real</b><span>Capa de estilos para el túnel</span></a></div>
+</main></body></html>

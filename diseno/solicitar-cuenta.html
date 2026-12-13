@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RIXS · Solicitar una cuenta</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#070b11}
+a{color:#60a5fa}a:hover{color:#93c5fd}
+input::placeholder,textarea::placeholder{color:#8792a2}
+</style>
+</head>
+<body>
+<div style="position: relative; min-height: 1080px; overflow: hidden; background: radial-gradient(circle at 30% 30%, #0f1a2b 0%, #080c13 55%, #05070b 100%); color: #e6eaf0; font-family: Inter, system-ui, sans-serif">
+  <svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0; opacity: 0.45"><defs><pattern id="rx-red2" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M0 60 L60 20 L120 60 M60 20 L60 120 M0 0 L120 120" fill="none" stroke="#1e3a5f" stroke-width="1"></path><circle cx="60" cy="20" r="2" fill="#3b82f6"></circle></pattern></defs><rect width="100%" height="100%" fill="url(#rx-red2)"></rect></svg>
+
+  <div style="position: relative; z-index: 1; max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: 40px 32px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; align-items: center; justify-content: space-between; gap: 16px">
+      <a href="login.html" style="display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid #2a3340; background: #0f141b; color: #e6eaf0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>Volver a iniciar sesión</a>
+      <div style="display: flex; align-items: center; gap: 10px"><div style="width: 36px; height: 36px; border-radius: 8px; background: #2563eb; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #fff">R</div><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700">RIXS</span></div>
+    </div>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start">
+      <form style="flex: 999 1 560px; min-width: 0; box-sizing: border-box; padding: 32px; border-radius: 14px; background: #0f141b; border: 1px solid #2a3340; display: flex; flex-direction: column; gap: 24px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 600">Solicita tu cuenta</h1>
+          <p style="margin: 0; color: #a3adbb; font-size: 15px">Toma unos 3 minutos. Los campos con * son obligatorios.</p>
+        </div>
+
+        <ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+          <li style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 8px; background: #172554; color: #dbeafe; font-size: 14px; font-weight: 600"><span style="width: 24px; height: 24px; border-radius: 50%; background: #2563eb; color: #fff; display: grid; place-items: center; font-size: 12px">1</span>Tus datos</li>
+          <li style="display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 8px; border: 1px solid #2a3340; color: #a3adbb; font-size: 14px"><span style="width: 24px; height: 24px; border-radius: 50%; border: 1px solid #3a4556; display: grid; place-items: center; font-size: 12px">2</span>Accesos que necesitas</li>
+        </ol>
+
+        <fieldset style="margin: 0; padding: 0; border: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+          <legend style="font-size: 16px; font-weight: 600; margin-bottom: 14px">Tus datos</legend>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-nomina" style="font-size: 14px; font-weight: 600">Nómina *</label><input id="s-nomina" type="text" inputmode="numeric" placeholder="Ej. 10245" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-badge" style="font-size: 14px; font-weight: 600">Badge o gafete</label><input id="s-badge" type="text" placeholder="Opcional" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-nombre" style="font-size: 14px; font-weight: 600">Nombre completo *</label><input id="s-nombre" type="text" autocomplete="name" placeholder="Nombre y apellidos" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-correo" style="font-size: 14px; font-weight: 600">Correo de trabajo *</label><input id="s-correo" type="email" autocomplete="email" placeholder="nombre@empresa.com" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-depto" style="font-size: 14px; font-weight: 600">Departamento *</label><select id="s-depto" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"><option>Selecciona tu departamento</option><option>Logística</option><option>Calidad</option><option>Producción</option><option>Mantenimiento</option></select></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-puesto" style="font-size: 14px; font-weight: 600">Puesto *</label><input id="s-puesto" type="text" placeholder="Ej. Supervisor de Logística" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+        </fieldset>
+
+        <fieldset style="margin: 0; padding: 0; border: 0; display: flex; flex-direction: column; gap: 14px">
+          <legend style="font-size: 16px; font-weight: 600; margin-bottom: 14px">Accesos que necesitas</legend>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px">
+            <label style="display: flex; gap: 12px; padding: 16px; border-radius: 10px; border: 2px solid #2563eb; background: #111c33; cursor: pointer">
+              <input type="radio" name="acceso" checked="checked" style="width: 20px; height: 20px; accent-color: #2563eb; margin: 0">
+              <span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">Igual que un compañero</b><span style="font-size: 13px; color: #a3adbb">Alguien con tu mismo puesto en tu área</span></span>
+            </label>
+            <label style="display: flex; gap: 12px; padding: 16px; border-radius: 10px; border: 1px solid #2a3340; background: #0b1016; cursor: pointer">
+              <input type="radio" name="acceso" style="width: 20px; height: 20px; accent-color: #2563eb; margin: 0">
+              <span style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 15px">Elegir pantallas</b><span style="font-size: 13px; color: #a3adbb">Escribe qué módulos usarás</span></span>
+            </label>
+          </div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 16px">
+            <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-igual" style="font-size: 14px; font-weight: 600">Nómina o nombre de ese compañero *</label><input id="s-igual" type="text" placeholder="Ej. 82516 o Ana López" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+            <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-jefe" style="font-size: 14px; font-weight: 600">¿Quién lo autoriza? (jefe directo) *</label><input id="s-jefe" type="text" placeholder="Nombre de tu jefe" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif"></div>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="s-com" style="font-size: 14px; font-weight: 600">Comentarios</label><textarea id="s-com" rows="2" placeholder="Opcional" style="box-sizing: border-box; padding: 10px 12px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif; resize: vertical"></textarea></div>
+        </fieldset>
+
+        <div style="display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px">
+          <a href="login.html" style="height: 48px; padding: 0 18px; border-radius: 8px; border: 1px solid #2a3340; color: #e6eaf0; display: inline-flex; align-items: center; text-decoration: none; font-size: 15px">Cancelar</a>
+          <button type="button" style="height: 48px; padding: 0 22px; border-radius: 8px; border: 0; background: #2563eb; color: #fff; font: 600 15px Inter, sans-serif">Enviar solicitud</button>
+        </div>
+      </form>
+
+      <aside style="flex: 1 1 300px; min-width: 0; box-sizing: border-box; padding: 24px; border-radius: 14px; background: #0f141b; border: 1px solid #2a3340; display: flex; flex-direction: column; gap: 18px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Qué pasa después</h2>
+        <ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 16px">
+          <li style="display: flex; gap: 12px"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #1c2430; border: 1px solid #3a4556; display: grid; place-items: center; font-size: 13px; font-weight: 600">1</span><span style="font-size: 14px; color: #c7cfda; line-height: 1.5"><b style="color: #e6eaf0">Sistemas revisa tu solicitud</b><br>y confirma los accesos con tu jefe.</span></li>
+          <li style="display: flex; gap: 12px"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #1c2430; border: 1px solid #3a4556; display: grid; place-items: center; font-size: 13px; font-weight: 600">2</span><span style="font-size: 14px; color: #c7cfda; line-height: 1.5"><b style="color: #e6eaf0">Te entregan una contraseña temporal</b><br>en persona.</span></li>
+          <li style="display: flex; gap: 12px"><span style="flex: none; width: 28px; height: 28px; border-radius: 50%; background: #1c2430; border: 1px solid #3a4556; display: grid; place-items: center; font-size: 13px; font-weight: 600">3</span><span style="font-size: 14px; color: #c7cfda; line-height: 1.5"><b style="color: #e6eaf0">En tu primer ingreso</b><br>eliges tu propia contraseña.</span></li>
+        </ol>
+        <div style="padding: 12px 14px; border-radius: 8px; background: #161c25; border: 1px solid #2a3340; font-size: 13px; color: #a3adbb; line-height: 1.5">¿Ya tenías cuenta y no puedes entrar? <a href="recuperar-contrasena.html" style="text-decoration: none; font-weight: 600">Recupera tu contraseña</a></div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<div id="rx-pila" role="status" aria-live="polite" style="position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:100;display:flex;flex-direction:column;gap:8px;width:min(92vw,420px)"></div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
+<script>
+function rxAviso(t){var p=document.getElementById('rx-pila'),d=document.createElement('div');d.textContent=t;d.style.cssText='padding:12px 14px;border-radius:8px;background:#161c25;color:#e6eaf0;border:1px solid #3a4556;border-left:4px solid #2563eb;box-shadow:0 8px 24px rgba(0,0,0,.45);font:14px Inter,system-ui,sans-serif';p.appendChild(d);setTimeout(function(){d.remove()},3500)}
+document.addEventListener('click',function(e){var b=e.target.closest('button,a[href="#"]');if(!b||b.dataset.rxOk)return;if(b.closest('#rx-menu')||b.getAttribute('aria-haspopup')||b.getAttribute('role')==='tab'||b.type==='submit')return;e.preventDefault();rxAviso('Maqueta: aquí se abriría «'+(b.textContent.trim().replace(/\s+/g,' ')||b.getAttribute('aria-label')||'esta acción')+'».')});
+document.querySelectorAll('input[type=radio]').forEach(function(r){r.addEventListener('change',function(){document.querySelectorAll('input[name="'+r.name+'"]').forEach(function(o){var l=o.closest('label');if(l){l.style.border=o.checked?'2px solid #2563eb':'1px solid #2a3340';l.style.background=o.checked?'#111c33':'#0b1016'}})})});
+</script>
+</body>
+</html>

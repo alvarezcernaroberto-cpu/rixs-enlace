@@ -5,78 +5,76 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>RIXS · Iniciar sesión</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
 <style>
-body{margin:0;background:#0f141b}
+body{margin:0;background:#070b11}
 a{color:#60a5fa}a:hover{color:#93c5fd}
 input::placeholder{color:#8792a2}
 </style>
 </head>
 <body>
-<div style="min-height: 900px; background: #0f141b; color: #e6eaf0; font-family: Inter, system-ui, sans-serif; display: flex; flex-wrap: wrap">
-  <section style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; padding: 56px 64px; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; border-right: 1px solid #1f2733; background: #121821">
-    <div style="display: flex; align-items: center; gap: 12px">
-      <div style="width: 40px; height: 40px; border-radius: 8px; background: #2563eb; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #fff">R</div>
-      <div style="display: flex; flex-direction: column">
-        <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.02em">RIXS</span>
-        <span style="font-size: 13px; color: #a3adbb">Planta de ejemplo</span>
-      </div>
-    </div>
-    <div style="display: flex; flex-direction: column; gap: 20px; max-width: 520px">
-      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 48px; line-height: 1.08; font-weight: 600; letter-spacing: -0.02em">La operación de la planta, en un solo lugar.</h1>
-      <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #a3adbb">Órdenes de mantenimiento, polivalencias, picking, calidad, producción y seguridad, con tu nómina de siempre.</p>
-    </div>
-    <p style="margin: 0; font-size: 13px; color: #a3adbb">¿Problemas para entrar? Escribe a sistemas de la planta.</p>
-  </section>
+<div style="position: relative; min-height: 900px; overflow: hidden; background: radial-gradient(circle at 30% 40%, #0f1a2b 0%, #080c13 55%, #05070b 100%); color: #e6eaf0; font-family: Inter, system-ui, sans-serif">
+  <svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0; opacity: 0.55">
+    <defs>
+      <pattern id="rx-red" width="120" height="120" patternUnits="userSpaceOnUse">
+        <path d="M0 60 L60 20 L120 60 M60 20 L60 120 M0 0 L120 120" fill="none" stroke="#1e3a5f" stroke-width="1"></path>
+        <circle cx="60" cy="20" r="2" fill="#3b82f6"></circle><circle cx="0" cy="60" r="1.5" fill="#2b4c7e"></circle><circle cx="120" cy="60" r="1.5" fill="#2b4c7e"></circle>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#rx-red)"></rect>
+  </svg>
+  <div style="position: absolute; left: 24px; bottom: 20px; padding: 6px 10px; border-radius: 6px; background: rgba(5,7,11,.7); border: 1px dashed #3a4556; color: #a3adbb; font-size: 12px">Aquí va el fondo animado actual del login (se conserva)</div>
 
-  <section style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; padding: 40px 48px; display: flex; flex-direction: column; gap: 24px">
-    <div style="display: flex; justify-content: flex-end; gap: 8px">
-      <button type="button" aria-label="Cambiar idioma" style="height: 44px; padding: 0 14px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; font: 600 13px Inter, sans-serif; cursor: pointer">ES</button>
-      <button type="button" aria-label="Cambiar a modo claro" style="width: 44px; height: 44px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; display: grid; place-items: center; cursor: pointer">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
-      </button>
+  <div style="position: relative; z-index: 1; min-height: 900px; box-sizing: border-box; padding: 40px 48px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 48px">
+    <div style="flex: 1 1 420px; max-width: 520px; display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; align-items: center; gap: 12px">
+        <div style="width: 44px; height: 44px; border-radius: 10px; background: #2563eb; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; color: #fff">R</div>
+        <div style="display: flex; flex-direction: column"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 0.02em">RIXS</span><span style="font-size: 13px; color: #a3adbb">Sistema de planta</span></div>
+      </div>
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 44px; line-height: 1.1; font-weight: 600; letter-spacing: -0.02em">La operación de la planta, en un solo lugar.</h1>
+      <p style="margin: 0; font-size: 16px; line-height: 1.55; color: #c7cfda; max-width: 460px">Mantenimiento, polivalencias, picking, calidad, producción y seguridad con tu nómina de siempre.</p>
     </div>
-    <div style="flex: 1; display: flex; align-items: center; justify-content: center">
-      <form onsubmit="var u=document.getElementById('usuario').value.trim(),c=document.getElementById('clave').value;if(!u||!c){document.getElementById('rx-error').hidden=false;return false}location.href='indicadores.html';return false" style="width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 20px">
-        <div style="display: flex; flex-direction: column; gap: 6px">
-          <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600">Inicia sesión</h2>
-          <p style="margin: 0; font-size: 15px; color: #a3adbb">Usa tu nómina, correo o badge.</p>
+
+    <div style="flex: 0 1 440px; width: 100%; max-width: 440px; box-sizing: border-box; padding: 32px; border-radius: 14px; background: #0f141b; border: 1px solid #2a3340; box-shadow: 0 24px 60px rgba(0,0,0,.5); display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; justify-content: space-between; align-items: center">
+        <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 26px; font-weight: 600">Inicia sesión</h2>
+        <div style="display: flex; gap: 6px">
+          <button type="button" aria-label="Cambiar idioma" style="height: 44px; padding: 0 12px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; font: 600 13px Inter, sans-serif">ES</button>
+          <button type="button" aria-label="Cambiar a modo claro" style="width: 44px; height: 44px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></button>
         </div>
-        
-          <div role="alert" id="rx-error" hidden style="display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 8px; background: #2a1517; border: 1px solid #7f1d1d; color: #fecaca; font-size: 14px; line-height: 1.45">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
-            <span>Escribe tu nómina y tu contraseña. Con datos incorrectos, aquí verías: «La nómina o la contraseña no coinciden».</span>
-          </div>
-        
+      </div>
+      
+      <form onsubmit="var u=document.getElementById('usuario').value.trim(),c=document.getElementById('clave').value;if(!u||!c){rxAviso('Escribe tu nómina y tu contraseña (cualquiera, es demo).');return false}location.href='inicio.html';return false" style="display: flex; flex-direction: column; gap: 18px">
         <div style="display: flex; flex-direction: column; gap: 8px">
           <label for="usuario" style="font-size: 14px; font-weight: 600">Nómina, correo o badge</label>
-          <input id="usuario" type="text" autocomplete="username" placeholder="Ej. 12345" value="" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 6px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif">
+          <input id="usuario" type="text" autocomplete="username" placeholder="Ej. 12345" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif">
         </div>
         <div style="display: flex; flex-direction: column; gap: 8px">
-          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+          <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
             <label for="clave" style="font-size: 14px; font-weight: 600">Contraseña</label>
-            <a href="#" style="font-size: 14px; text-decoration: none; padding: 12px 0; margin: -12px 0">¿Olvidaste tu contraseña?</a>
+            <a href="recuperar-contrasena.html" style="font-size: 14px; text-decoration: none; padding: 12px 0; margin: -12px 0">¿Olvidaste tu contraseña?</a>
           </div>
-          <input id="clave" type="password" autocomplete="current-password" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 6px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif">
+          <div style="position: relative">
+            <input id="clave" type="password" autocomplete="current-password" style="width: 100%; height: 48px; box-sizing: border-box; padding: 0 52px 0 14px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif">
+            <button type="button" aria-label="Mostrar contraseña" style="position: absolute; right: 2px; top: 2px; width: 44px; height: 44px; border: 0; background: transparent; color: #a3adbb; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button>
+          </div>
         </div>
-        <label style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #c7cfda; min-height: 44px; cursor: pointer">
-          <input type="checkbox" style="width: 18px; height: 18px; accent-color: #2563eb">Mantener la sesión en este equipo
-        </label>
-        <button type="submit" style="height: 48px; border-radius: 6px; border: 0; background: #2563eb; color: #fff; font: 600 16px Inter, sans-serif; cursor: pointer">Entrar a RIXS</button>
-        <p style="margin: 0; font-size: 14px; color: #a3adbb; text-align: center">¿Aún no tienes cuenta? <a href="#" style="font-weight: 600; text-decoration: none; display: inline-block; padding: 12px 4px; margin: -12px 0">Solicítala aquí</a></p>
+        <label style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #c7cfda; min-height: 44px; cursor: pointer"><input type="checkbox" style="width: 20px; height: 20px; accent-color: #2563eb">Mantener la sesión en este equipo</label>
+        <button type="submit" style="height: 48px; border-radius: 8px; border: 0; background: #2563eb; color: #fff; font: 600 16px Inter, sans-serif">Entrar a RIXS</button>
       </form>
+      <div style="display: flex; align-items: center; gap: 12px; color: #8792a2; font-size: 13px"><div style="flex: 1; height: 1px; background: #2a3340"></div>¿Primera vez?<div style="flex: 1; height: 1px; background: #2a3340"></div></div>
+      <a href="solicitar-cuenta.html" style="height: 48px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; font: 600 15px Inter, sans-serif; display: flex; align-items: center; justify-content: center; text-decoration: none">Solicitar una cuenta</a>
+      <p style="margin: 0; font-size: 12px; color: #8792a2; text-align: center"><a href="#" style="color: #8792a2">Aviso de privacidad</a></p>
     </div>
-    <p style="margin: 0; font-size: 12px; color: #8792a2; text-align: center">RIXS · Planta de ejemplo · <a href="#" style="color: #8792a2">Aviso de privacidad</a></p>
-  </section>
+  </div>
 </div>
-<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
 
 <div id="rx-pila" role="status" aria-live="polite" style="position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:100;display:flex;flex-direction:column;gap:8px;width:min(92vw,420px)"></div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
 <script>
 function rxAviso(t){var p=document.getElementById('rx-pila'),d=document.createElement('div');d.textContent=t;d.style.cssText='padding:12px 14px;border-radius:8px;background:#161c25;color:#e6eaf0;border:1px solid #3a4556;border-left:4px solid #2563eb;box-shadow:0 8px 24px rgba(0,0,0,.45);font:14px Inter,system-ui,sans-serif';p.appendChild(d);setTimeout(function(){d.remove()},3500)}
-document.addEventListener('click',function(e){var b=e.target.closest('button,a[href="#"]');if(!b||b.dataset.rxOk)return;if(b.closest('#rx-menu')||b.getAttribute('aria-haspopup')||b.getAttribute('role')==='tab'||b.type==='submit')return;e.preventDefault();rxAviso('Maqueta: aquí se abriría «'+(b.textContent.trim()||b.getAttribute('aria-label')||'esta acción')+'».')});
+document.addEventListener('click',function(e){var b=e.target.closest('button,a[href="#"]');if(!b||b.dataset.rxOk)return;if(b.closest('#rx-menu')||b.getAttribute('aria-haspopup')||b.getAttribute('role')==='tab'||b.type==='submit')return;e.preventDefault();rxAviso('Maqueta: aquí se abriría «'+(b.textContent.trim().replace(/\s+/g,' ')||b.getAttribute('aria-label')||'esta acción')+'».')});
+document.querySelectorAll('input[type=radio]').forEach(function(r){r.addEventListener('change',function(){document.querySelectorAll('input[name="'+r.name+'"]').forEach(function(o){var l=o.closest('label');if(l){l.style.border=o.checked?'2px solid #2563eb':'1px solid #2a3340';l.style.background=o.checked?'#111c33':'#0b1016'}})})});
 </script>
-<p style="position:fixed;left:16px;bottom:16px;margin:0;padding:8px 12px;border-radius:6px;background:#1c2430;color:#c7cfda;font:13px Inter,system-ui,sans-serif">Demo: escribe cualquier nómina y contraseña y entra</p>
 </body>
 </html>
