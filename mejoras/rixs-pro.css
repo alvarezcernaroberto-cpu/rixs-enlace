@@ -1,0 +1,154 @@
+/* ======================================================================
+   RIXS PRO - capa de pulido visual para TODOS los modulos
+   ----------------------------------------------------------------------
+   Como instalar (entorno de pruebas primero):
+     Pegar este archivo completo AL FINAL de  Web/assets/responsivo.css
+     (todas las paginas cargan responsivo.css al ultimo, asi que esta capa
+     gana sin tocar ninguna pagina).
+   Usa los tokens que ya existen en tema-controles.css (--rx-*), asi que
+   respeta el modo claro/oscuro. Para quitarlo: borrar este bloque.
+   ====================================================================== */
+
+@media screen {
+
+  /* 1. Encabezado sin fondo de "ondas tecnologicas": superficie lisa */
+  .sp-header .sp-banner,
+  .sp-header .sp-banner-h,
+  .sp-header .sp-banner-claro,
+  .sp-header .sp-banner-obscuro { display: none !important; }
+  .sp-header {
+    background: var(--rx-sup, #161c25) !important;
+    border: 1px solid var(--rx-borde, #2a3340) !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+
+  /* 2. Botones flotantes (menu y candado) ya no tapan el contenido */
+  body.sp-base, body { scroll-padding-bottom: 120px; }
+  .sp-pagina, main, .main-container, .content-single-container { padding-bottom: 112px !important; }
+  #sp-boton-seguridad {
+    width: 40px !important; height: 40px !important;
+    left: 12px !important; bottom: 12px !important;
+    opacity: .85; box-shadow: var(--rx-sombra-1, none) !important;
+  }
+  #sp-boton-seguridad:hover, #sp-boton-seguridad:focus-visible { opacity: 1; }
+  .mn-cuerpo { padding-bottom: 120px !important; }
+
+  /* 3. Tipografia y numeros: una sola voz, cifras alineadas */
+  body.sp-base, body { font-family: var(--rx-fuente) !important; -webkit-font-smoothing: antialiased; }
+  .kpi-value, .stat-value, .num, .t-num, .sp-tile b, .kpi-card strong {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+  h1, h2, h3, .sp-titulo, .section-title, .modal-title { letter-spacing: -0.01em; }
+
+  /* 4. Tarjetas: sin brillos ni sombras pesadas, borde fino y consistente */
+  .card, .sp-card, .kpi-card, .stat-card, .dash-card, .module-card-btn, .sp-tile {
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    border-radius: var(--rx-r-lg, 8px) !important;
+  }
+  /* tarjeta dentro de tarjeta: quitar el doble marco */
+  .card .card, .sp-card .sp-card, .card .sp-card, .sp-card .card {
+    background: var(--rx-sup-2, #1c2430) !important;
+  }
+
+  /* 5. Botones: misma altura, objetivo tactil comodo */
+  .btn, .sp-boton, .btn-action, .btn-primary, .btn-secondary, .btn-save,
+  .btn-cancel, .btn-danger, .btn-red, .btn-stroke, .tab-btn {
+    min-height: 40px;
+    border-radius: var(--rx-r-md, 6px) !important;
+    box-shadow: none !important;
+    transition: background-color var(--rx-trans, 120ms ease-out), border-color var(--rx-trans, 120ms ease-out);
+  }
+  .btn:hover, .sp-boton:hover, .btn-action:hover { transform: none !important; }
+
+  /* 6. Foco visible con teclado (accesibilidad) */
+  :focus-visible {
+    outline: 2px solid var(--rx-foco, #60a5fa) !important;
+    outline-offset: 2px !important;
+  }
+
+  /* 7. Campos de fecha: icono del calendario visible en modo oscuro */
+  html:not([data-theme="light"]) input[type="date"]::-webkit-calendar-picker-indicator,
+  html:not([data-theme="light"]) input[type="month"]::-webkit-calendar-picker-indicator,
+  html:not([data-theme="light"]) input[type="time"]::-webkit-calendar-picker-indicator,
+  html:not([data-theme="light"]) input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+    filter: invert(1); opacity: .75; cursor: pointer;
+  }
+
+  /* 8. Pestanas: sin barra de desplazamiento visible, con desvanecido al borde */
+  .tabs, .pk-tabs, .main-tabs, .tab-bar {
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent);
+            mask-image: linear-gradient(90deg, #000 92%, transparent);
+  }
+  .tabs::-webkit-scrollbar, .pk-tabs::-webkit-scrollbar,
+  .main-tabs::-webkit-scrollbar, .tab-bar::-webkit-scrollbar { display: none; }
+
+  /* 9. Tablas: desplazamiento horizontal limpio, encabezado fijo, filas legibles */
+  .sp-tabla-wrap, .table-wrapper, .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .sp-tabla thead th, .table-wrapper thead th, .table-scroll thead th {
+    position: sticky; top: 0; z-index: 1;
+    background: var(--rx-sup-2, #1c2430);
+    font-size: var(--rx-t-xs, 12px); text-transform: uppercase; letter-spacing: .04em;
+    color: var(--rx-texto-2, #a3adbb);
+  }
+  .sp-tabla td, .table-wrapper td, .table-scroll td { vertical-align: middle; }
+
+  /* 10. Mensajes de la app (reemplazo de las ventanas emergentes, ver rixs-avisos.js) */
+  .rx-aviso-pila {
+    position: fixed; z-index: 99999; left: 50%; top: 16px; transform: translateX(-50%);
+    display: flex; flex-direction: column; gap: 8px; width: min(92vw, 440px); pointer-events: none;
+  }
+  .rx-aviso {
+    pointer-events: auto; display: flex; gap: 10px; align-items: flex-start;
+    padding: 12px 14px; border-radius: var(--rx-r-lg, 8px);
+    background: var(--rx-sup, #161c25); color: var(--rx-texto, #e6eaf0);
+    border: 1px solid var(--rx-borde-2, #3a4556); border-left: 4px solid var(--rx-acento, #2563eb);
+    box-shadow: var(--rx-sombra-2, 0 8px 24px rgba(0,0,0,.4));
+    font-size: var(--rx-t-md, 14px); line-height: 1.4;
+    animation: rx-aviso-entra 160ms ease-out;
+  }
+  .rx-aviso.error { border-left-color: var(--rx-error, #ef4444); }
+  .rx-aviso.ok { border-left-color: var(--rx-ok, #22c55e); }
+  .rx-aviso button {
+    margin-left: auto; background: none; border: 0; color: var(--rx-texto-2, #a3adbb);
+    font-size: 18px; line-height: 1; cursor: pointer; min-width: 32px; min-height: 32px;
+  }
+  @keyframes rx-aviso-entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
+  /* 11. Celular: menos aire desperdiciado y controles comodos */
+  @media (max-width: 600px) {
+    /* tablas como tarjetas (las marca rixs-ajustes.js) */
+    table.rx-tabla-tarjetas, table.rx-tabla-tarjetas tbody { display: block; width: 100% !important; min-width: 0 !important; }
+    table.rx-tabla-tarjetas thead { display: none; }
+    table.rx-tabla-tarjetas tr {
+      display: block; margin: 0 0 10px; padding: 10px 12px;
+      border: 1px solid var(--rx-borde, #2a3340); border-radius: var(--rx-r-lg, 8px);
+      background: var(--rx-sup, #161c25);
+    }
+    table.rx-tabla-tarjetas td {
+      display: grid; grid-template-columns: minmax(90px, 36%) 1fr; gap: 8px;
+      padding: 6px 0 !important; border: 0 !important; text-align: left !important;
+      white-space: normal !important; word-break: break-word;
+    }
+    table.rx-tabla-tarjetas td::before {
+      content: attr(data-rx-col);
+      font-size: var(--rx-t-xs, 12px); color: var(--rx-texto-2, #a3adbb);
+      text-transform: uppercase; letter-spacing: .04em;
+    }
+    table.rx-tabla-tarjetas td:not([data-rx-col]), table.rx-tabla-tarjetas td[data-rx-col=""] { grid-template-columns: 1fr; }
+    table.rx-tabla-tarjetas td:not([data-rx-col])::before, table.rx-tabla-tarjetas td[data-rx-col=""]::before { content: none; }
+    .table-scroll:has(> table.rx-tabla-tarjetas), .sp-tabla-wrap:has(> table.rx-tabla-tarjetas),
+    .table-wrapper:has(> table.rx-tabla-tarjetas) { overflow-x: visible !important; }
+
+    .card, .sp-card { padding: 14px !important; }
+    .btn, .sp-boton, .btn-action, .tab-btn { min-height: 44px; }
+    input, select, textarea { font-size: 16px !important; } /* evita el zoom automatico en iPhone */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}

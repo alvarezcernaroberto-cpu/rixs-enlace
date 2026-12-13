@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>RIXS · Vista previa de mejoras</title>
+<style>
+:root{--f:#0f141b;--s:#161c25;--s2:#1c2430;--b:#2a3340;--t:#e6eaf0;--t2:#a3adbb;--a:#2563eb;--ok:#22c55e;--av:#f59e0b}
+*{box-sizing:border-box}body{margin:0;background:var(--f);color:var(--t);font:15px/1.55 "Segoe UI",system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 16px 64px}
+.tag{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--av);color:#1a1205;font-weight:700;font-size:12px;letter-spacing:.04em}
+h1{font-size:28px;margin:12px 0 6px;letter-spacing:-.01em}h2{font-size:18px;margin:32px 0 10px}
+p{color:var(--t2);margin:0 0 12px}
+.paso{background:var(--s);border:1px solid var(--b);border-radius:8px;padding:16px;margin:10px 0;display:grid;grid-template-columns:32px 1fr;gap:12px}
+.n{width:32px;height:32px;border-radius:50%;background:var(--s2);border:1px solid var(--b);display:grid;place-items:center;font-weight:700}
+.paso p{margin:4px 0 0}
+a.bm{display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:10px 16px;border-radius:6px;background:var(--a);color:#fff;font-weight:700;text-decoration:none;cursor:grab}
+ul{margin:0;padding-left:20px;color:var(--t2)}li{margin:6px 0}b{color:var(--t)}
+.nota{border-left:4px solid var(--av);background:var(--s);padding:12px 14px;border-radius:6px;color:var(--t2)}
+</style></head><body><main>
+<span class="tag">ENTORNO DE PRUEBAS</span>
+<h1>Vista previa de las mejoras de diseño</h1>
+<p>Prueba las mejoras sobre el RIXS real sin cambiar nada en el servidor. Solo se ven en tu navegador, en la pantalla donde las actives; al recargar, todo vuelve a como está hoy.</p>
+
+<h2>Cómo activarla</h2>
+<div class="paso"><div class="n">1</div><div><b>Arrastra este botón a tu barra de favoritos</b> (en Chrome o Edge; si no ves la barra, presiona Ctrl+Shift+B).
+<p><a class="bm" href="javascript:(async()=>{try{const b='https://alvarezcernaroberto-cpu.github.io/rixs-enlace/mejoras/';const g=f=>fetch(b+f+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()});if(!document.getElementById('rxpro')){const s=document.createElement('style');s.id='rxpro';s.textContent=await g('rixs-pro.css');document.head.appendChild(s);for(const f of['rixs-avisos.js','rixs-ajustes.js']){const e=document.createElement('script');e.textContent=await g(f);document.body.appendChild(e);}}if(window.rxAviso)rxAviso('Vista previa de mejoras activa en esta pantalla.','ok');}catch(e){alert('No se pudo cargar la vista previa de mejoras.');}})();">✦ Mejoras RIXS</a></p></div></div>
+<div class="paso"><div class="n">2</div><div><b>Abre RIXS e inicia sesión</b> como siempre.</div></div>
+<div class="paso"><div class="n">3</div><div><b>En cada pantalla, toca el favorito "Mejoras RIXS".</b><p>Aparece un aviso verde arriba que confirma que la vista previa está activa. Al cambiar de pantalla, tócalo otra vez.</p></div></div>
+
+<h2>Qué cambia</h2>
+<ul>
+<li><b>Encabezado liso</b>, sin el fondo de ondas.</li>
+<li><b>Los botones del menú y del candado ya no tapan contenido.</b></li>
+<li><b>Avisos dentro de la página</b> en lugar de ventanas emergentes (rojo si es error, verde si salió bien).</li>
+<li><b>Un solo idioma:</b> "Work Orders" pasa a "Órdenes de trabajo", "Dashboard" a "Tablero", "Overview" a "Resumen" y "Mantto." a "Mantenimiento".</li>
+<li><b>Tablas como tarjetas en celular</b>, con el nombre de la columna junto a cada dato.</li>
+<li>Tarjetas y botones parejos, foco visible con teclado, calendario visible en modo oscuro, pestañas sin barra y encabezados de tabla fijos.</li>
+</ul>
+
+<h2>Qué revisar</h2>
+<ul>
+<li>Menú, Mantenimiento › Órdenes de trabajo, Picking, Inventario MRO, Calidad, Producción y Seguridad.</li>
+<li>Prueba también en el celular (con el navegador en vista de escritorio, o pídele a Claude que lo active).</li>
+<li>Anota lo que se vea raro y pásaselo a Claude.</li>
+</ul>
+<p class="nota" style="margin-top:24px">Si todo se ve bien, el lunes estos archivos se pegan en la copia de pruebas de RIXS en la planta (instrucciones en LEEME.md). Hasta entonces no hay ningún cambio en el sistema.</p>
+</main></body></html>
