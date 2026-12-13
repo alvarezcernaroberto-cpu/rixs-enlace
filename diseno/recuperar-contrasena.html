@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RIXS · Recuperar contraseña</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#070b11}
+a{color:#60a5fa}a:hover{color:#93c5fd}
+input::placeholder{color:#8792a2}
+</style>
+</head>
+<body>
+<div style="position: relative; min-height: 960px; overflow: hidden; background: radial-gradient(circle at 70% 30%, #0f1a2b 0%, #080c13 55%, #05070b 100%); color: #e6eaf0; font-family: Inter, system-ui, sans-serif">
+  <svg aria-hidden="true" width="100%" height="100%" style="position: absolute; inset: 0; opacity: 0.45"><defs><pattern id="rx-red3" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M0 60 L60 20 L120 60 M60 20 L60 120 M0 0 L120 120" fill="none" stroke="#1e3a5f" stroke-width="1"></path><circle cx="60" cy="20" r="2" fill="#3b82f6"></circle></pattern></defs><rect width="100%" height="100%" fill="url(#rx-red3)"></rect></svg>
+
+  <div style="position: relative; z-index: 1; max-width: 640px; margin: 0 auto; box-sizing: border-box; padding: 40px 24px; display: flex; flex-direction: column; gap: 20px">
+    <a href="login.html" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px; border-radius: 8px; border: 1px solid #2a3340; background: #0f141b; color: #e6eaf0; text-decoration: none; font-size: 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>Volver a iniciar sesión</a>
+
+    <div style="box-sizing: border-box; padding: 32px; border-radius: 14px; background: #0f141b; border: 1px solid #2a3340; box-shadow: 0 24px 60px rgba(0,0,0,.5); display: flex; flex-direction: column; gap: 22px">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600">Recupera tu contraseña</h1>
+        <p style="margin: 0; color: #a3adbb; font-size: 15px">Elige cómo quieres comprobar que eres tú.</p>
+      </div>
+
+      <div role="tablist" aria-label="Forma de recuperar" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+        
+          <button type="button" role="tab" aria-selected="false" style="min-height: 64px; padding: 10px 12px; border-radius: 10px; text-align: left; display: flex; flex-direction: column; gap: 2px; cursor: pointer; color: #e6eaf0; font-family: Inter, sans-serif; background: #0b1016; border: 1px solid #2a3340">
+            <span style="font-size: 14px; font-weight: 600">Por correo</span>
+            <span style="font-size: 12px; color: #a3adbb">No activo por ahora</span>
+          </button>
+        
+          <button type="button" role="tab" aria-selected="true" style="min-height: 64px; padding: 10px 12px; border-radius: 10px; text-align: left; display: flex; flex-direction: column; gap: 2px; cursor: pointer; color: #e6eaf0; font-family: Inter, sans-serif; background: #111c33; border: 2px solid #2563eb">
+            <span style="font-size: 14px; font-weight: 600">Con mi autenticador</span>
+            <span style="font-size: 12px; color: #a3adbb">Código de la app</span>
+          </button>
+        
+          <button type="button" role="tab" aria-selected="false" style="min-height: 64px; padding: 10px 12px; border-radius: 10px; text-align: left; display: flex; flex-direction: column; gap: 2px; cursor: pointer; color: #e6eaf0; font-family: Inter, sans-serif; background: #0b1016; border: 1px solid #2a3340">
+            <span style="font-size: 14px; font-weight: 600">Con RH o TI</span>
+            <span style="font-size: 12px; color: #a3adbb">Te ayudan en persona</span>
+          </button>
+        
+      </div>
+
+      
+        <form style="display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="r-usuario" style="font-size: 14px; font-weight: 600">Nómina o correo</label><input id="r-usuario" type="text" autocomplete="username" placeholder="Ej. 12345" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif"></div>
+          <div style="display: flex; flex-direction: column; gap: 8px"><label for="r-codigo" style="font-size: 14px; font-weight: 600">Código de tu app autenticadora</label><input id="r-codigo" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="6 dígitos" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 20px 'Space Grotesk', sans-serif; letter-spacing: 0.3em"><span style="font-size: 13px; color: #8792a2">También sirve uno de tus códigos de respaldo.</span></div>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 16px">
+            <div style="display: flex; flex-direction: column; gap: 8px"><label for="r-nueva" style="font-size: 14px; font-weight: 600">Contraseña nueva</label><input id="r-nueva" type="password" autocomplete="new-password" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif"></div>
+            <div style="display: flex; flex-direction: column; gap: 8px"><label for="r-conf" style="font-size: 14px; font-weight: 600">Confírmala</label><input id="r-conf" type="password" autocomplete="new-password" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 8px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif"></div>
+          </div>
+          <ul aria-label="Requisitos de la contraseña" style="margin: 0; padding: 14px 16px; list-style: none; border-radius: 8px; background: #161c25; border: 1px solid #2a3340; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c7cfda">
+            <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Mínimo 12 caracteres</li>
+            <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2.4" aria-hidden="true"><path d="M5 12l5 5L20 7"></path></svg>Sin tu nómina, tu nombre ni el de la empresa</li>
+            <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8792a2" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle></svg>Distinta de tus últimas contraseñas</li>
+          </ul>
+          <button type="submit" style="height: 48px; border-radius: 8px; border: 0; background: #2563eb; color: #fff; font: 600 16px Inter, sans-serif">Cambiar contraseña</button>
+        </form>
+      
+
+      
+
+      
+    </div>
+  </div>
+</div>
+
+<div id="rx-pila" role="status" aria-live="polite" style="position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:100;display:flex;flex-direction:column;gap:8px;width:min(92vw,420px)"></div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
+<script>
+function rxAviso(t){var p=document.getElementById('rx-pila'),d=document.createElement('div');d.textContent=t;d.style.cssText='padding:12px 14px;border-radius:8px;background:#161c25;color:#e6eaf0;border:1px solid #3a4556;border-left:4px solid #2563eb;box-shadow:0 8px 24px rgba(0,0,0,.45);font:14px Inter,system-ui,sans-serif';p.appendChild(d);setTimeout(function(){d.remove()},3500)}
+document.addEventListener('click',function(e){var b=e.target.closest('button,a[href="#"]');if(!b||b.dataset.rxOk)return;if(b.closest('#rx-menu')||b.getAttribute('aria-haspopup')||b.getAttribute('role')==='tab'||b.type==='submit')return;e.preventDefault();rxAviso('Maqueta: aquí se abriría «'+(b.textContent.trim().replace(/\s+/g,' ')||b.getAttribute('aria-label')||'esta acción')+'».')});
+document.querySelectorAll('input[type=radio]').forEach(function(r){r.addEventListener('change',function(){document.querySelectorAll('input[name="'+r.name+'"]').forEach(function(o){var l=o.closest('label');if(l){l.style.border=o.checked?'2px solid #2563eb':'1px solid #2a3340';l.style.background=o.checked?'#111c33':'#0b1016'}})})});
+</script>
+</body>
+</html>

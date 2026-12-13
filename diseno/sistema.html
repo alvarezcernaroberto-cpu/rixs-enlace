@@ -10,7 +10,7 @@
 body{margin:0;background:#0f141b}
 </style>
 </head>
-<body style="display:flex;justify-content:center;padding:24px 0;min-height:100vh;box-sizing:border-box">
+<body>
 <div style="width: 1200px; height: 840px; box-sizing: border-box; padding: 48px; background: #0f141b; color: #e6eaf0; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; gap: 28px">
   <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
     <div style="display: flex; flex-direction: column; gap: 6px">
@@ -147,12 +147,13 @@ body{margin:0;background:#0f141b}
     <div style="padding: 14px 16px; border: 1px solid #2a3340; border-radius: 8px"><b style="color: #e6eaf0">Reglas</b><br>Un botón principal por pantalla · toque mínimo 44 px · sin sombras ni degradados</div>
   </section>
 </div>
-<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
 
 <div id="rx-pila" role="status" aria-live="polite" style="position:fixed;left:50%;top:20px;transform:translateX(-50%);z-index:100;display:flex;flex-direction:column;gap:8px;width:min(92vw,420px)"></div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
 <script>
 function rxAviso(t){var p=document.getElementById('rx-pila'),d=document.createElement('div');d.textContent=t;d.style.cssText='padding:12px 14px;border-radius:8px;background:#161c25;color:#e6eaf0;border:1px solid #3a4556;border-left:4px solid #2563eb;box-shadow:0 8px 24px rgba(0,0,0,.45);font:14px Inter,system-ui,sans-serif';p.appendChild(d);setTimeout(function(){d.remove()},3500)}
-document.addEventListener('click',function(e){var b=e.target.closest('button,a[href="#"]');if(!b||b.dataset.rxOk)return;if(b.closest('#rx-menu')||b.getAttribute('aria-haspopup')||b.getAttribute('role')==='tab'||b.type==='submit')return;e.preventDefault();rxAviso('Maqueta: aquí se abriría «'+(b.textContent.trim()||b.getAttribute('aria-label')||'esta acción')+'».')});
+document.addEventListener('click',function(e){var b=e.target.closest('button,a[href="#"]');if(!b||b.dataset.rxOk)return;if(b.closest('#rx-menu')||b.getAttribute('aria-haspopup')||b.getAttribute('role')==='tab'||b.type==='submit')return;e.preventDefault();rxAviso('Maqueta: aquí se abriría «'+(b.textContent.trim().replace(/\s+/g,' ')||b.getAttribute('aria-label')||'esta acción')+'».')});
+document.querySelectorAll('input[type=radio]').forEach(function(r){r.addEventListener('change',function(){document.querySelectorAll('input[name="'+r.name+'"]').forEach(function(o){var l=o.closest('label');if(l){l.style.border=o.checked?'2px solid #2563eb':'1px solid #2a3340';l.style.background=o.checked?'#111c33':'#0b1016'}})})});
 </script>
 </body>
 </html>

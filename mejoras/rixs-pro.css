@@ -23,6 +23,29 @@
     backdrop-filter: none !important;
   }
 
+  /* 1b. Barra superior: alturas y controles parejos, ruta legible */
+  .sp-header { min-height: 64px; border-radius: 10px !important; padding-top: 10px !important; padding-bottom: 10px !important; }
+  .sp-header .sp-btn, .sp-header .lang-btn, .sp-header .sp-tema { min-width: 40px; height: 40px; border-radius: 8px !important; }
+  .sp-header .sp-clock { font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .sp-header .sp-ruta { font-size: 14px; gap: 8px; }
+  .sp-header .sp-ruta b { font-weight: 600; color: var(--rx-texto, #e6eaf0); }
+  .sp-header .sp-ruta-ir { color: var(--rx-texto-2, #a3adbb); border-radius: 6px; padding: 4px 6px; }
+  .sp-header .sp-ruta-ir:hover { color: var(--rx-texto, #e6eaf0); background: var(--rx-sup-2, #1c2430); }
+  .sp-header .sp-hb-campo { height: 40px; border-radius: 8px; }
+
+  /* 1c. Barra lateral (riel) y menu: indicador claro, menos ruido */
+  .sp-bar { background-color: var(--rx-sup, #161c25) !important; border-right: 1px solid var(--rx-borde, #2a3340) !important; }
+  .sp-bar:hover { box-shadow: inset -3px 0 0 var(--rx-acento, #2563eb) !important; }
+  .sp-nav { background-color: var(--rx-sup, #161c25) !important; }
+  .sp-nav .mn-top { padding: 20px 20px 14px !important; }
+  .sp-nav .mn-buscar input { height: 40px; border-radius: 8px !important; }
+  .sp-nav .mn-cerrar { width: 40px !important; height: 40px !important; border-radius: 8px !important; }
+  .sp-nav .mn-cab { min-height: 48px; border-radius: 8px !important; }
+  .sp-nav .mn-ic { width: 36px !important; height: 36px !important; border-radius: 8px !important; }
+  .sp-nav .mn-link { padding: 9px 10px !important; font-size: 14px !important; border-radius: 6px !important; }
+  .sp-nav .mn-link.actual { background: var(--rx-acento-suave, rgba(59,130,246,.14)) !important; color: var(--rx-texto, #e6eaf0) !important; }
+  .sp-nav .mn-chip { min-height: 32px; border-radius: 999px !important; padding: 4px 12px !important; }
+
   /* 2. Botones flotantes (menu y candado) ya no tapan el contenido */
   body.sp-base, body { scroll-padding-bottom: 120px; }
   .sp-pagina, main, .main-container, .content-single-container { padding-bottom: 112px !important; }
@@ -126,8 +149,7 @@
   label:has(> input[type="checkbox"]), label:has(> input[type="radio"]) { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
   /* icono de "ver contrasena" y similares: area de toque minima */
   .toggle-password, .btn-ver-password, button[aria-label="Ver contraseña"] { min-width: 44px; min-height: 44px; }
-  /* video de fondo del login: quieto (2.2.2) */
-  .bg-container video, video[loop][muted]:not([controls]) { display: none !important; }
+  /* el fondo animado del login se conserva (decision de Roberto); con "reducir movimiento" del sistema queda quieto */
 
   /* 11. Celular: menos aire desperdiciado y controles comodos */
   @media (max-width: 600px) {
