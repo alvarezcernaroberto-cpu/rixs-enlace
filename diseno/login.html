@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RIXS · Iniciar sesión</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0f141b}
+a{color:#60a5fa}a:hover{color:#93c5fd}
+input::placeholder{color:#8792a2}
+</style>
+</head>
+<body>
+<div style="min-height: 900px; background: #0f141b; color: #e6eaf0; font-family: Inter, system-ui, sans-serif; display: flex; flex-wrap: wrap">
+  <section style="flex: 1 1 520px; min-width: 0; box-sizing: border-box; padding: 56px 64px; display: flex; flex-direction: column; justify-content: space-between; gap: 48px; border-right: 1px solid #1f2733; background: #121821">
+    <div style="display: flex; align-items: center; gap: 12px">
+      <div style="width: 40px; height: 40px; border-radius: 8px; background: #2563eb; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #fff">R</div>
+      <div style="display: flex; flex-direction: column">
+        <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 0.02em">RIXS</span>
+        <span style="font-size: 13px; color: #a3adbb">Planta de ejemplo</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 20px; max-width: 520px">
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 48px; line-height: 1.08; font-weight: 600; letter-spacing: -0.02em">La operación de la planta, en un solo lugar.</h1>
+      <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #a3adbb">Órdenes de mantenimiento, polivalencias, picking, calidad, producción y seguridad, con tu nómina de siempre.</p>
+    </div>
+    <p style="margin: 0; font-size: 13px; color: #a3adbb">¿Problemas para entrar? Escribe a sistemas de la planta.</p>
+  </section>
+
+  <section style="flex: 1 1 480px; min-width: 0; box-sizing: border-box; padding: 40px 48px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; justify-content: flex-end; gap: 8px">
+      <button type="button" aria-label="Cambiar idioma" style="height: 44px; padding: 0 14px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; font: 600 13px Inter, sans-serif; cursor: pointer">ES</button>
+      <button type="button" aria-label="Cambiar a modo claro" style="width: 44px; height: 44px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; display: grid; place-items: center; cursor: pointer">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+    <div style="flex: 1; display: flex; align-items: center; justify-content: center">
+      <form onsubmit="return false" style="width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 20px">
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600">Inicia sesión</h2>
+          <p style="margin: 0; font-size: 15px; color: #a3adbb">Usa tu nómina, correo o badge.</p>
+        </div>
+        
+          <div role="alert" style="display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; border-radius: 8px; background: #2a1517; border: 1px solid #7f1d1d; color: #fecaca; font-size: 14px; line-height: 1.45">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" aria-hidden="true" style="flex: none; margin-top: 1px"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16h.01"/></svg>
+            <span>La nómina o la contraseña no coinciden. Revisa mayúsculas y números, o usa «¿Olvidaste tu contraseña?».</span>
+          </div>
+        
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <label for="usuario" style="font-size: 14px; font-weight: 600">Nómina, correo o badge</label>
+          <input id="usuario" type="text" autocomplete="username" placeholder="Ej. 12345" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 6px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif">
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 8px">
+          <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+            <label for="clave" style="font-size: 14px; font-weight: 600">Contraseña</label>
+            <a href="#" style="font-size: 14px; text-decoration: none; padding: 12px 0; margin: -12px 0">¿Olvidaste tu contraseña?</a>
+          </div>
+          <input id="clave" type="password" autocomplete="current-password" style="height: 48px; box-sizing: border-box; padding: 0 14px; border-radius: 6px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 16px Inter, sans-serif">
+        </div>
+        <label style="display: flex; align-items: center; gap: 10px; font-size: 14px; color: #c7cfda; min-height: 44px; cursor: pointer">
+          <input type="checkbox" style="width: 18px; height: 18px; accent-color: #2563eb">Mantener la sesión en este equipo
+        </label>
+        <button type="submit" style="height: 48px; border-radius: 6px; border: 0; background: #2563eb; color: #fff; font: 600 16px Inter, sans-serif; cursor: pointer">Entrar a RIXS</button>
+        <p style="margin: 0; font-size: 14px; color: #a3adbb; text-align: center">¿Aún no tienes cuenta? <a href="#" style="font-weight: 600; text-decoration: none; display: inline-block; padding: 12px 4px; margin: -12px 0">Solicítala aquí</a></p>
+      </form>
+    </div>
+    <p style="margin: 0; font-size: 12px; color: #8792a2; text-align: center">RIXS · Planta de ejemplo · <a href="#" style="color: #8792a2">Aviso de privacidad</a></p>
+  </section>
+</div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
+</body>
+</html>

@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RIXS · Sistema de diseño</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0f141b}
+</style>
+</head>
+<body style="display:flex;justify-content:center;padding:24px 0;min-height:100vh;box-sizing:border-box">
+<div style="width: 1200px; height: 840px; box-sizing: border-box; padding: 48px; background: #0f141b; color: #e6eaf0; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column; gap: 28px">
+  <div style="display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+    <div style="display: flex; flex-direction: column; gap: 6px">
+      <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 600">Sistema de diseño RIXS</h1>
+      <p style="margin: 0; color: #a3adbb; font-size: 15px">Una sola fuente para las 63 pantallas. Cada valor ya existe como token <span style="font-family: Consolas, monospace; color: #c7cfda">--rx-*</span> en tema-controles.css.</p>
+    </div>
+    <div style="flex: none; display: grid; grid-template-columns: repeat(4, 104px); gap: 8px; font-size: 12px; color: #a3adbb; text-align: center">
+      <div style="padding: 10px 12px; border: 1px solid #2a3340; border-radius: 8px"><b style="display: block; white-space: nowrap; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #f87171">175 → 10</b>colores</div>
+      <div style="padding: 10px 12px; border: 1px solid #2a3340; border-radius: 8px"><b style="display: block; white-space: nowrap; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #f87171">47 → 7</b>tamaños de letra</div>
+      <div style="padding: 10px 12px; border: 1px solid #2a3340; border-radius: 8px"><b style="display: block; white-space: nowrap; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #f87171">17 → 4</b>redondeos</div>
+      <div style="padding: 10px 12px; border: 1px solid #2a3340; border-radius: 8px"><b style="display: block; white-space: nowrap; font-family: 'Space Grotesk', sans-serif; font-size: 20px; color: #f87171">46 → 3</b>tipos de botón</div>
+    </div>
+  </div>
+
+  <section style="display: flex; flex-direction: column; gap: 12px">
+    <h2 style="margin: 0; font-size: 13px; color: #a3adbb; text-transform: uppercase; letter-spacing: 0.08em">Color</h2>
+    <div style="display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 10px">
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #0f141b"></div>
+          <span style="font-size: 12px; font-weight: 600">Fondo</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-fondo</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#0f141b</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #161c25"></div>
+          <span style="font-size: 12px; font-weight: 600">Superficie</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-sup</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#161c25</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #1c2430"></div>
+          <span style="font-size: 12px; font-weight: 600">Superficie 2</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-sup-2</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#1c2430</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #2a3340"></div>
+          <span style="font-size: 12px; font-weight: 600">Borde</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-borde</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#2a3340</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #e6eaf0"></div>
+          <span style="font-size: 12px; font-weight: 600">Texto</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-texto</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#e6eaf0</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #a3adbb"></div>
+          <span style="font-size: 12px; font-weight: 600">Texto 2</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-texto-2</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#a3adbb</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #2563eb"></div>
+          <span style="font-size: 12px; font-weight: 600">Acento</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-acento</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#2563eb</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #34d399"></div>
+          <span style="font-size: 12px; font-weight: 600">Bien</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-ok</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#34d399</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #fbbf24"></div>
+          <span style="font-size: 12px; font-weight: 600">Aviso</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-aviso</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#fbbf24</span>
+        </div>
+      
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <div style="height: 64px; border-radius: 8px; border: 1px solid #3a4556; background: #f87171"></div>
+          <span style="font-size: 12px; font-weight: 600">Error</span>
+          <span style="font-size: 11px; color: #a3adbb; font-family: Consolas, monospace">--rx-error</span>
+          <span style="font-size: 11px; color: #8792a2; font-family: Consolas, monospace">#f87171</span>
+        </div>
+      
+    </div>
+  </section>
+
+  <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px">
+    <section style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-size: 13px; color: #a3adbb; text-transform: uppercase; letter-spacing: 0.08em">Tipografía</h2>
+      <div style="display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid #2a3340; border-radius: 8px; background: #161c25">
+        <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #8792a2">Título 32</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 600">Órdenes de trabajo</span></div>
+        <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #8792a2">Cifra 30</span><span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums">128</span></div>
+        <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #8792a2">Sección 16</span><span style="font-size: 16px; font-weight: 600">Órdenes por estado</span></div>
+        <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #8792a2">Texto 15</span><span style="font-size: 15px">Revisa mayúsculas y números.</span></div>
+        <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #8792a2">Tabla 14</span><span style="font-size: 14px">PM_PRENSA_MENSUAL</span></div>
+        <div style="display: flex; align-items: baseline; gap: 16px"><span style="width: 92px; font-size: 12px; color: #8792a2">Etiqueta 12</span><span style="font-size: 12px; color: #a3adbb; text-transform: uppercase; letter-spacing: 0.06em">Programada</span></div>
+        <p style="margin: 4px 0 0; font-size: 12px; color: #8792a2">Space Grotesk para títulos y cifras · Inter para todo lo demás. Sustituto sin descargas: Segoe UI.</p>
+      </div>
+    </section>
+
+    <section style="display: flex; flex-direction: column; gap: 12px">
+      <h2 style="margin: 0; font-size: 13px; color: #a3adbb; text-transform: uppercase; letter-spacing: 0.08em">Componentes</h2>
+      <div style="display: flex; flex-direction: column; gap: 16px; padding: 20px; border: 1px solid #2a3340; border-radius: 8px; background: #161c25">
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+          <button type="button" style="height: 44px; padding: 0 18px; border-radius: 6px; border: 0; background: #2563eb; color: #fff; font: 600 15px Inter, sans-serif">Principal</button>
+          <button type="button" style="height: 44px; padding: 0 16px; border-radius: 6px; border: 1px solid #2a3340; background: #1c2430; color: #e6eaf0; font: 500 14px Inter, sans-serif">Secundario</button>
+          <button type="button" style="height: 44px; padding: 0 16px; border-radius: 6px; border: 1px solid #7f1d1d; background: transparent; color: #fca5a5; font: 500 14px Inter, sans-serif">Peligro</button>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px">
+          <span style="padding: 3px 10px; border-radius: 999px; background: #1f2733; color: #c7cfda; font-size: 12px; font-weight: 600">Abierta</span>
+          <span style="padding: 3px 10px; border-radius: 999px; background: #3a1416; color: #fca5a5; font-size: 12px; font-weight: 600">Vencida · 11 días</span>
+          <span style="padding: 3px 10px; border-radius: 999px; background: #172554; color: #93c5fd; font-size: 12px; font-weight: 600">En proceso</span>
+          <span style="padding: 3px 10px; border-radius: 999px; background: #0f2e22; color: #6ee7b7; font-size: 12px; font-weight: 600">Cerrada</span>
+          <span style="padding: 3px 10px; border-radius: 999px; background: #3a1416; color: #fca5a5; font-size: 12px; font-weight: 600">Emergente</span>
+          <span style="padding: 3px 10px; border-radius: 999px; background: #3b2a0c; color: #fbbf24; font-size: 12px; font-weight: 600">Atención</span>
+        </div>
+        <div style="display: flex; flex-direction: column; gap: 6px">
+          <label for="demo" style="font-size: 14px; font-weight: 600">Campo</label>
+          <input id="demo" type="text" placeholder="Ej. 12345" style="height: 44px; box-sizing: border-box; padding: 0 12px; border-radius: 6px; border: 1px solid #3a4556; background: #0b1016; color: #e6eaf0; font: 15px Inter, sans-serif">
+        </div>
+        <div role="status" style="display: flex; gap: 10px; padding: 12px 14px; border-radius: 8px; border: 1px solid #3a4556; border-left: 4px solid #34d399; background: #161c25; font-size: 14px">Cambios guardados.</div>
+      </div>
+    </section>
+  </div>
+
+  <section style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; font-size: 13px; color: #c7cfda">
+    <div style="padding: 14px 16px; border: 1px solid #2a3340; border-radius: 8px"><b style="color: #e6eaf0">Espacio</b><br>4 · 8 · 12 · 16 · 24 · 32 · 48 px</div>
+    <div style="padding: 14px 16px; border: 1px solid #2a3340; border-radius: 8px"><b style="color: #e6eaf0">Redondeo</b><br>6 controles · 8 tarjetas · 10 avisos · 999 etiquetas</div>
+    <div style="padding: 14px 16px; border: 1px solid #2a3340; border-radius: 8px"><b style="color: #e6eaf0">Reglas</b><br>Un botón principal por pantalla · toque mínimo 44 px · sin sombras ni degradados</div>
+  </section>
+</div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
+</body>
+</html>

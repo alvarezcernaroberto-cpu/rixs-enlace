@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>RIXS · Indicadores de mantenimiento</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0f141b}
+a{color:#60a5fa}a:hover{color:#93c5fd}
+</style>
+</head>
+<body>
+<div style="min-height: 1040px; background: #0f141b; color: #e6eaf0; font-family: Inter, system-ui, sans-serif; display: flex; flex-direction: column">
+  <header style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 14px 32px; border-bottom: 1px solid #1f2733; background: #121821">
+    <div style="display: flex; align-items: center; gap: 10px">
+      <div style="width: 32px; height: 32px; border-radius: 6px; background: #2563eb; display: grid; place-items: center; font-family: 'Space Grotesk', sans-serif; font-weight: 700; color: #fff">R</div>
+      <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; letter-spacing: 0.02em">RIXS</span>
+    </div>
+    <nav aria-label="Ruta" style="display: flex; gap: 8px; align-items: center; font-size: 14px; color: #a3adbb">
+      <a href="#" style="color: #a3adbb; text-decoration: none">Mantenimiento</a><span aria-hidden="true">/</span><span style="color: #e6eaf0; font-weight: 600">Indicadores</span>
+    </nav>
+    <div style="flex: 1 1 200px; display: flex; justify-content: flex-end; gap: 8px">
+      <label style="display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 12px; border: 1px solid #2a3340; border-radius: 6px; background: #0b1016; color: #8792a2; font-size: 14px; min-width: 220px">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" placeholder="Buscar pantalla, orden o equipo" style="border: 0; outline: 0; background: transparent; color: #e6eaf0; font: 14px Inter, sans-serif; width: 100%">
+      </label>
+      <button type="button" aria-label="Notificaciones" style="width: 44px; height: 44px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; display: grid; place-items: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></button>
+      <button type="button" aria-label="Mi cuenta" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #3a4556; background: #1c2430; color: #e6eaf0; font: 600 13px Inter, sans-serif">JM</button>
+    </div>
+  </header>
+
+  <main style="width: 100%; max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 32px; display: flex; flex-direction: column; gap: 24px">
+    <div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+      <div style="display: flex; flex-direction: column; gap: 6px">
+        <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 600; letter-spacing: -0.01em">Indicadores de mantenimiento</h1>
+        <p style="margin: 0; color: #a3adbb; font-size: 15px">Periodo del 1 de enero al 12 de diciembre de 2026 · todos los tipos</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <button type="button" style="height: 44px; padding: 0 14px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; font: 500 14px Inter, sans-serif">Cambiar periodo</button>
+        <button type="button" style="height: 44px; padding: 0 14px; border-radius: 6px; border: 1px solid #2a3340; background: #161c25; color: #e6eaf0; font: 500 14px Inter, sans-serif">Descargar Excel</button>
+        <a href="ordenes.html" style="height: 44px; padding: 0 16px; border-radius: 6px; background: #2563eb; color: #fff; font: 600 14px Inter, sans-serif; display: inline-flex; align-items: center; text-decoration: none">Ver órdenes de trabajo</a>
+      </div>
+    </div>
+
+    <section aria-label="Atraso" style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch; padding: 28px; border-radius: 10px; border: 1px solid #5b3a12; background: #1d1810">
+      <div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 10px">
+        <span style="display: inline-flex; align-self: flex-start; padding: 4px 10px; border-radius: 999px; background: #3b2a0c; color: #fbbf24; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase">Atención</span>
+        <p style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 56px; font-weight: 600; line-height: 1; font-variant-numeric: tabular-nums">124 <span style="font-size: 22px; color: #d6c7a8; font-weight: 500">órdenes abiertas</span></p>
+        <p style="margin: 0; color: #d6c7a8; font-size: 15px; line-height: 1.5">De 128 órdenes del periodo se han cerrado 2. Casi todas son preventivos programados que no se han capturado como terminados.</p>
+      </div>
+      <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px; justify-content: center">
+        <div style="display: flex; justify-content: space-between; font-size: 14px; color: #d6c7a8"><span>Cerradas 2 de 128</span><span style="font-variant-numeric: tabular-nums">1.6 %</span></div>
+        <div role="img" aria-label="1.6 por ciento de órdenes cerradas" style="height: 10px; border-radius: 999px; background: #3a2f1c; overflow: hidden"><div style="width: 1.6%; min-width: 6px; height: 100%; background: #fbbf24"></div></div>
+        <div style="display: flex; justify-content: space-between; font-size: 13px; color: #a8987a"><span>Meta: [META DE CIERRE %]</span><span>2 en proceso</span></div>
+        <a href="ordenes.html" style="align-self: flex-start; font-size: 14px; font-weight: 600; color: #fbbf24; text-decoration: none">Revisar las órdenes abiertas →</a>
+      </div>
+    </section>
+
+    <section aria-label="Resumen" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+      <div style="padding: 18px 20px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 13px; color: #a3adbb">Órdenes del periodo</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums">128</span>
+        <span style="font-size: 13px; color: #8792a2">127 preventivas · 1 emergente</span>
+      </div>
+      <div style="padding: 18px 20px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 13px; color: #a3adbb">Tiempo muerto</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums">5.1 h</span>
+        <span style="font-size: 13px; color: #8792a2">2 equipos con paro</span>
+      </div>
+      <div style="padding: 18px 20px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 13px; color: #a3adbb">Críticas o altas</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums">0</span>
+        <span style="font-size: 13px; color: #8792a2">Sin pendientes urgentes</span>
+      </div>
+      <div style="padding: 18px 20px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; display: flex; flex-direction: column; gap: 6px">
+        <span style="font-size: 13px; color: #a3adbb">Costo de refacciones</span>
+        <span style="font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; color: #a3adbb; line-height: 36px">Sin registrar</span>
+        <span style="font-size: 13px; color: #8792a2">Captura costos al cerrar una orden</span>
+      </div>
+    </section>
+
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <section style="flex: 1 1 420px; min-width: 0; padding: 22px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; display: flex; flex-direction: column; gap: 16px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Órdenes por estado</h2>
+        
+          <div style="display: grid; grid-template-columns: 110px 1fr 48px; gap: 12px; align-items: center; font-size: 14px">
+            <span style="color: #c7cfda">Abierta</span>
+            <div style="height: 10px; border-radius: 999px; background: #1f2733; overflow: hidden"><div style="height: 100%; border-radius: 999px; min-width: 6px; width: 96.88%; background: #fbbf24"></div></div>
+            <span style="text-align: right; font-variant-numeric: tabular-nums; font-weight: 600">124</span>
+          </div>
+        
+          <div style="display: grid; grid-template-columns: 110px 1fr 48px; gap: 12px; align-items: center; font-size: 14px">
+            <span style="color: #c7cfda">En proceso</span>
+            <div style="height: 10px; border-radius: 999px; background: #1f2733; overflow: hidden"><div style="height: 100%; border-radius: 999px; min-width: 6px; width: 1.56%; background: #60a5fa"></div></div>
+            <span style="text-align: right; font-variant-numeric: tabular-nums; font-weight: 600">2</span>
+          </div>
+        
+          <div style="display: grid; grid-template-columns: 110px 1fr 48px; gap: 12px; align-items: center; font-size: 14px">
+            <span style="color: #c7cfda">Cerrada</span>
+            <div style="height: 10px; border-radius: 999px; background: #1f2733; overflow: hidden"><div style="height: 100%; border-radius: 999px; min-width: 6px; width: 1.56%; background: #34d399"></div></div>
+            <span style="text-align: right; font-variant-numeric: tabular-nums; font-weight: 600">1</span>
+          </div>
+        
+      </section>
+      <section style="flex: 1 1 420px; min-width: 0; padding: 22px; border-radius: 8px; border: 1px solid #2a3340; background: #161c25; display: flex; flex-direction: column; gap: 16px">
+        <h2 style="margin: 0; font-size: 16px; font-weight: 600">Tiempo muerto por equipo</h2>
+        
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span style="color: #c7cfda">MOL-014 · Molde de inyección</span><span style="font-variant-numeric: tabular-nums; font-weight: 600">280 min</span></div>
+            <div style="height: 10px; border-radius: 999px; background: #1f2733; overflow: hidden"><div style="height: 100%; border-radius: 999px; min-width: 6px; width: 100.00%; background: #f97316"></div></div>
+          </div>
+        
+          <div style="display: flex; flex-direction: column; gap: 6px">
+            <div style="display: flex; justify-content: space-between; gap: 12px; font-size: 14px"><span style="color: #c7cfda">CMP-02 · Compresor</span><span style="font-variant-numeric: tabular-nums; font-weight: 600">26 min</span></div>
+            <div style="height: 10px; border-radius: 999px; background: #1f2733; overflow: hidden"><div style="height: 100%; border-radius: 999px; min-width: 6px; width: 9.29%; background: #f97316"></div></div>
+          </div>
+        
+        <p style="margin: 0; font-size: 13px; color: #8792a2">Mano de obra: sin registros en el periodo. Se llena al capturar horas en cada orden.</p>
+      </section>
+    </div>
+  </main>
+</div>
+<a href="./" style="position:fixed;right:16px;bottom:16px;z-index:50;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#1a1205;font:600 13px Inter,system-ui,sans-serif;text-decoration:none">Entorno de pruebas · ver todas</a>
+</body>
+</html>

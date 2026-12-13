@@ -32,7 +32,7 @@ Estos no se arreglan con una capa global, hay que entrar al código de cada pant
 
 **Conviene corregir**
 - **Demasiados botones con el mismo peso:** Órdenes de trabajo tiene 10 juntos. Dejar uno principal ("Nueva orden") y mandar el resto a un menú "Más" o a pestañas.
-- **Indicadores sin contexto:** 161 abiertas contra 1 cerrada es el dato clave de Mantenimiento y pesa lo mismo que "0 críticas". Hay que destacar el atraso y compararlo contra una meta.
+- **Indicadores sin contexto:** el atraso de órdenes abiertas contra cerradas es el dato clave de Mantenimiento y pesa lo mismo que "0 críticas". Hay que destacar el atraso y compararlo contra una meta.
 - **Colores de números sin significado** (Picking: naranja, azul, morado y verde). El color debe significar algo: rojo es problema, verde es bien y el resto neutro.
 - **Filtros que ocupan una pantalla entera** antes de la tabla: juntarlos en una barra plegable.
 - **Tarjeta dentro de tarjeta** (Mantenimiento, Calidad): dobles márgenes que desperdician espacio.
