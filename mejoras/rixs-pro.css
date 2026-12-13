@@ -118,6 +118,17 @@
   }
   @keyframes rx-aviso-entra { from { transform: translateY(-6px); } to { transform: none; } }
 
+
+  /* 12. Accesibilidad (auditoria WCAG 2.1 AA) */
+  input::placeholder, textarea::placeholder { color: #8792a2 !important; opacity: 1; }        /* 1.4.3: ~5:1 */
+  html[data-theme="light"] input::placeholder, html[data-theme="light"] textarea::placeholder { color: #5b6573 !important; }
+  input[type="checkbox"], input[type="radio"] { width: 20px; height: 20px; accent-color: var(--rx-acento, #2563eb); }
+  label:has(> input[type="checkbox"]), label:has(> input[type="radio"]) { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; cursor: pointer; }
+  /* icono de "ver contrasena" y similares: area de toque minima */
+  .toggle-password, .btn-ver-password, button[aria-label="Ver contraseña"] { min-width: 44px; min-height: 44px; }
+  /* video de fondo del login: quieto (2.2.2) */
+  .bg-container video, video[loop][muted]:not([controls]) { display: none !important; }
+
   /* 11. Celular: menos aire desperdiciado y controles comodos */
   @media (max-width: 600px) {
     /* tablas como tarjetas (las marca rixs-ajustes.js) */

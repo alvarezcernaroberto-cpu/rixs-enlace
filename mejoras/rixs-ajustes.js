@@ -1,5 +1,6 @@
 /* ======================================================================
    RIXS - ajustes de pantalla (paquete 2, parte global)
+   3) Accesibilidad: liga etiquetas a sus campos y agrega autocompletado.
    1) Textos en un solo idioma: cambia los letreros en ingles que quedaron
       mezclados ("Work Orders", "Dashboard", "Overview", "Mantto.").
    2) Tablas en celular: debajo de 600 px cada fila se muestra como tarjeta,
@@ -67,6 +68,35 @@
     Array.prototype.forEach.call(lista, etiquetarTabla);
   }
 
+  /* ---------- 3. Accesibilidad de formularios (auditoria WCAG) ---------- */
+  var nId = 0;
+  function arreglarCampos(raiz) {
+    if (!raiz || !raiz.querySelectorAll) return;
+    Array.prototype.forEach.call(raiz.querySelectorAll('input:not([type=hidden]), select, textarea'), function (c) {
+      // autocompletado para usuario y contrasena (1.3.5)
+      if (!c.getAttribute('autocomplete')) {
+        if (c.type === 'password') c.setAttribute('autocomplete', 'current-password');
+        else if (/usuario|user|nomina|correo|email/i.test(c.id + ' ' + c.name)) c.setAttribute('autocomplete', 'username');
+      }
+      // ligar la etiqueta visible al campo (1.3.1, 3.3.2)
+      var tieneNombre = c.getAttribute('aria-label') || c.getAttribute('aria-labelledby') || c.closest('label') ||
+        (c.id && document.querySelector('label[for="' + (window.CSS && CSS.escape ? CSS.escape(c.id) : c.id) + '"]'));
+      if (tieneNombre) return;
+      var cont = c.parentElement, lab = null;
+      for (var i = 0; i < 3 && cont && !lab; i++) {
+        lab = cont.querySelector('label:not([for])');
+        if (lab && lab.contains(c)) lab = null;
+        cont = cont.parentElement;
+      }
+      if (lab) {
+        if (!c.id) c.id = 'rx-campo-' + (++nId);
+        lab.setAttribute('for', c.id);
+      } else if (c.placeholder) {
+        c.setAttribute('aria-label', c.placeholder);
+      }
+    });
+  }
+
   /* ---------- arranque y cambios en vivo ---------- */
   var pendiente = false, nuevos = [];
   function procesar() {
@@ -74,13 +104,14 @@
     var lote = nuevos; nuevos = [];
     for (var i = 0; i < lote.length; i++) {
       recorrer(lote[i]);
-      if (lote[i].nodeType === 1) etiquetarTablas(lote[i].closest ? (lote[i].closest('table') || lote[i]) : lote[i]);
+      if (lote[i].nodeType === 1) { etiquetarTablas(lote[i].closest ? (lote[i].closest('table') || lote[i]) : lote[i]); arreglarCampos(lote[i]); }
     }
     arreglarTitulo();
   }
   function iniciar() {
     recorrer(document.body);
     etiquetarTablas(document.body);
+    arreglarCampos(document.body);
     arreglarTitulo();
     new MutationObserver(function (muts) {
       for (var i = 0; i < muts.length; i++) {
