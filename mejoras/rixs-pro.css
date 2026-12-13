@@ -116,7 +116,7 @@
     margin-left: auto; background: none; border: 0; color: var(--rx-texto-2, #a3adbb);
     font-size: 18px; line-height: 1; cursor: pointer; min-width: 32px; min-height: 32px;
   }
-  @keyframes rx-aviso-entra { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+  @keyframes rx-aviso-entra { from { transform: translateY(-6px); } to { transform: none; } }
 
   /* 11. Celular: menos aire desperdiciado y controles comodos */
   @media (max-width: 600px) {
