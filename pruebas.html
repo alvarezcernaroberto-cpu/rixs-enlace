@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>RIXS - Pruebas</title>
+<style>body{font-family:system-ui,sans-serif;background:#1a0f24;color:#e5e7eb;display:flex;min-height:100vh;
+align-items:center;justify-content:center;margin:0;text-align:center;padding:16px;box-sizing:border-box}
+.tag{display:inline-block;margin-bottom:12px;padding:4px 10px;border-radius:999px;background:#f59e0b;color:#1a0f24;font-weight:700;font-size:13px}</style></head>
+<body><div><div class="tag">ENTORNO DE PRUEBAS</div><div id="m">Abriendo RIXS de pruebas&hellip;</div></div>
+<script>
+/* Enlace fijo del entorno de PRUEBAS. Lee enlace-pruebas.json (lo publica la PC personal) y nunca toca enlace.json (produccion). */
+fetch('enlace-pruebas.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (d) {
+  var url = d && String(d.url || '').replace(/\/+$/, '');
+  if (/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(url)) { location.replace(url + location.hash); return; }
+  throw new Error();
+}).catch(function () {
+  document.getElementById('m').innerHTML = 'El entorno de pruebas no est&aacute; prendido ahorita.<br>Enciende RIXS y el t&uacute;nel en la PC personal.';
+});
+</script></body></html>
